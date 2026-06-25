@@ -6,10 +6,10 @@ function App() {
       {/* Hero Section */}
       <section className="hero">
         <div className="hero-content">
-          <h1>Hi, I'm Sanmathi</h1>
-
+          <h1>
+            Hi, I'm <span>Sundari</span>
+          </h1>
           <h2>MERN Stack Developer</h2>
-
           <p>
             Passionate about building responsive web applications using
             MongoDB, Express.js, React, and Node.js.
@@ -19,7 +19,6 @@ function App() {
             <a href="#projects" className="btn">
               View Projects
             </a>
-
             <a href="#contact" className="btn-outline">
               Contact Me
             </a>
@@ -30,7 +29,6 @@ function App() {
       {/* About */}
       <section className="section">
         <h2>About Me</h2>
-
         <p>
           I am a MERN Stack Developer and Engineering student with a passion
           for creating modern, user-friendly web applications. I enjoy solving
@@ -50,7 +48,7 @@ function App() {
           <div className="card">React</div>
           <div className="card">Node.js</div>
           <div className="card">Express.js</div>
-          <div className="card">MongoDB</div>
+          <div className="card">MongoDB Atlas</div>
           <div className="card">Git & GitHub</div>
         </div>
       </section>
@@ -77,21 +75,17 @@ function App() {
           </div>
 
           <div className="project-card">
-            <h3>Attendance Tracker</h3>
-
+            <h3>Attendance Management System</h3>
             <p>
-              Full-stack attendance management system built using React.js,
-              Express.js, Node.js, and MongoDB Atlas. The application stores
-              daily attendance records of students in MongoDB Atlas and allows
-              efficient attendance tracking and management.
-            </p>
-
-            <p>
-              <strong>Live Project:</strong>
+              Full-stack MERN application that stores the daily attendance of
+              students in MongoDB Atlas. Built using React.js, Express.js,
+              Node.js, and MongoDB. The system allows users to mark attendance,
+              manage student records, and securely store attendance data in the
+              cloud.
             </p>
 
             <a
-              href="https://attendance-system-1-frontend-5s6k.onrender.com"
+              href="https://attendance-system-1-frontend-1kya.onrender.com"
               target="_blank"
               rel="noreferrer"
               className="btn"
@@ -116,8 +110,8 @@ function App() {
       <section className="section" id="contact">
         <h2>Contact Me</h2>
 
-        <p>📧 sanmathijayabal4124@gmail.com</p>
-        <p>📱 +91 9488878412</p>
+        <p>📧 sundarisundari84804@gmail.com</p>
+        <p>📱 +91 8754349549</p>
 
         <div className="buttons">
           <a
